@@ -1,0 +1,19 @@
+{
+  "name": "template-variable-replacer",
+  "version": "1.0.0",
+  "description": "Small Node.js utility to substitute {{variable}} placeholders in a template using data from a JSON file.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js ./sample/template.txt ./sample/data.json ./output/result.txt",
+    "test": "node index.js ./sample/template.txt ./sample/data.json ./output/result.txt"
+  },
+  "keywords": [
+    "template",
+    "variable",
+    "replace",
+    "node"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}
